@@ -13,3 +13,6 @@
 [submodule "plugins/tmux-yank"]
 	path = plugins/tmux-yank
 	url = https://github.com/tmux-plugins/tmux-yank.git
+[submodule "plugins/vim-tmux-navigator"]
+	path = plugins/vim-tmux-navigator
+	url = https://git::@github.com/christoomey/vim-tmux-navigator
